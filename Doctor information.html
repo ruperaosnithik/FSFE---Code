@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Information</title>
+
+  <style>
+    .doctor-section {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .doctor-section h2 {
+      margin: 0 0 18px;
+      color: navy;
+      font-size: 20px;
+    }
+
+    .doctor-list {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .doctor-card {
+      flex: 1 1 180px;
+      max-width: 220px;
+      padding: 18px 12px;
+      border: 1px solid skyblue;
+      border-radius: 6px;
+      background-color: white;
+      font-size: 14px;
+    }
+
+    .doctor-card h3 {
+      margin: 4px 0 14px;
+      color: navy;
+      font-size: 16px;
+    }
+
+    .doctor-card p {
+      margin: 8px 0;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <section class="doctor-section">
+    <h2>Doctor Information</h2>
+
+    <div class="doctor-list">
+      <article class="doctor-card">
+        <h3>Dr. Ravi</h3>
+        <p>Specialization: Cardiologist</p>
+        <p>Experience: 10 Years</p>
+        <p>Timing: 9 AM - 1 PM</p>
+      </article>
+
+      <article class="doctor-card">
+        <h3>Dr. Priya</h3>
+        <p>Specialization: Dermatologist</p>
+        <p>Experience: 8 Years</p>
+        <p>Timing: 10 AM - 2 PM</p>
+      </article>
+
+      <article class="doctor-card">
+        <h3>Dr. Kumar</h3>
+        <p>Specialization: Dentist</p>
+        <p>Experience: 5 Years</p>
+        <p>Timing: 2 PM - 6 PM</p>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

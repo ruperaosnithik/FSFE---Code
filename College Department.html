@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Departments</title>
+
+  <style>
+    .department-section {
+      max-width: 900px;
+      margin: 40px auto;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .department-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .department-box {
+      padding: 18px;
+      border: 2px solid blue;
+      background-color: lightblue;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .department-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="department-section">
+    <h2>College Departments</h2>
+
+    <div class="department-grid">
+      <div class="department-box">Computer Science</div>
+      <div class="department-box">Electronics</div>
+      <div class="department-box">Information Technology</div>
+      <div class="department-box">Mechanical</div>
+      <div class="department-box">Civil</div>
+      <div class="department-box">Electrical</div>
+    </div>
+  </section>
+</body>
+</html>
